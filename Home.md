@@ -1,5 +1,7 @@
 # Welcome to the LKHODRA (الخضرة والغلة) Wiki 🌿🍊
 
+**Live:** <https://bosaj.github.io/lkhodra/>
+
 **LKHODRA (الخضرة والغلة المغربية والعالمية)** is the authoritative open-source botanical, nutritional, and **12-Month & 4-Season Organ Chronobiology** encyclopedia celebrating Morocco's agricultural terroirs alongside the world's finest fruits, vegetables, roots, berries, brassicas, legumes, nuts, and culinary herbs.
 
 ---
